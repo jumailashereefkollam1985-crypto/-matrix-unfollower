@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MATRIX UNFOLLOWER</string>
+    <string name="accessibility_description">Finds visible interface labels and provides user-controlled scrolling and confirmed single taps.</string>
+</resources>
